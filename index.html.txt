@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoalZone - Football Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #08120f;
+            color: white;
+        }
+
+        header {
+            background: #10221b;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #b8f36b;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #b8f36b;
+        }
+
+        .hero {
+            min-height: 400px;
+            padding: 80px 7%;
+            background: linear-gradient(120deg, #10221b, #244d31);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #b8f36b;
+        }
+
+        .hero p {
+            color: #ccc;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #b8f36b;
+            color: #10221b;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+
+        .football {
+            font-size: 150px;
+        }
+
+        section {
+            padding: 50px 7%;
+        }
+
+        h2 {
+            margin-bottom: 25px;
+            font-size: 30px;
+        }
+
+        .match-container,
+        .team-container,
+        .news-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: #10221b;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid #294034;
+        }
+
+        .card h3 {
+            margin: 12px 0;
+        }
+
+        .score {
+            color: #b8f36b;
+            font-size: 25px;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+
+        .team-icon {
+            font-size: 45px;
+        }
+
+        .news-container .card {
+            text-align: left;
+        }
+
+        footer {
+            background: #10221b;
+            text-align: center;
+            padding: 20px;
+            color: #aaa;
+        }
+
+        @media(max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .match-container,
+            .team-container,
+            .news-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="logo">GOALZONE ⚽</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#matches">Matches</a>
+            <a href="#teams">Teams</a>
+            <a href="#news">News</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <div class="hero" id="home">
+        <div>
+            <h1>LIVE THE <span>GAME.</span></h1>
+
+            <p>
+                Welcome to GoalZone Football Hub.
+                Get football updates, match scores,
+                teams and latest football news.
+            </p>
+
+            <a href="#matches" class="btn">Explore Matches</a>
+        </div>
+
+        <div class="football">⚽</div>
+    </div>
+
+    <!-- Matches Section -->
+    <section id="matches">
+
+        <h2>🏆 Featured Matches</h2>
+
+        <div class="match-container">
+
+            <div class="card">
+                <h3>🔴 Red Lions</h3>
+                <div class="score">2 - 1</div>
+                <h3>🔵 Blue Stars</h3>
+                <p>Full Time</p>
+            </div>
+
+            <div class="card">
+                <h3>⚫ United FC</h3>
+                <div class="score">VS</div>
+                <h3>🟡 Golden FC</h3>
+                <p>Upcoming Match</p>
+            </div>
+
+            <div class="card">
+                <h3>🟢 Green City</h3>
+                <div class="score">VS</div>
+                <h3>⚪ White Town</h3>
+                <p>Tomorrow</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Teams Section -->
+    <section id="teams">
+
+        <h2>⚽ Popular Teams</h2>
+
+        <div class="team-container">
+
+            <div class="card">
+                <div class="team-icon">🔴</div>
+                <h3>Red Lions</h3>
+            </div>
+
+            <div class="card">
+                <div class="team-icon">🔵</div>
+                <h3>Blue Stars</h3>
+            </div>
+
+            <div class="card">
+                <div class="team-icon">⚫</div>
+                <h3>United FC</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section id="news">
+
+        <h2>📰 Latest Football News</h2>
+
+        <div class="news-container">
+
+            <div class="card">
+                <h3>🏆 Football Tournament</h3>
+                <p>Get ready for exciting football tournaments.</p>
+            </div>
+
+            <div class="card">
+                <h3>🥅 Football Training</h3>
+                <p>Improve your football skills with daily practice.</p>
+            </div>
+
+            <div class="card">
+                <h3>👟 Football Community</h3>
+                <p>Join football fans and share your passion.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 GoalZone Football Website. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
